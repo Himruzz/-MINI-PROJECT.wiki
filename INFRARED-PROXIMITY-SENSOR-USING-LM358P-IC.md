@@ -1,5 +1,5 @@
 # Welcome to the -MINI-PROJECT##  
-# ![LM358 DIP package](https://drive.google.com/file/d/1M3PHj-pSTCrO5bdV1frsgq1vBfFKviMa/view?usp=drive_link)INFRARED PROXIMITY SENSOR USING LM358P IC
+#iNFRARED PROXIMITY SENSOR USING LM358P IC
 # INTRODUCTION :
 Infrared obstacle detector circuits play a vital role in various applications where the
 detection of the obstacle is necessary. These uses infrared technology to detect the
@@ -53,3 +53,5 @@ o/p turns on When no object is near the IR
 proximity sensor, we need LED to be turned
 OFF. So we adjust the potentiometer so as to
 make the voltage at inverting input more than non-inverting
+https://drive.google.com/file/d/1M3PHj-pSTCrO5bdV1frsgq1vBfFKviMa/view?usp=drive_link
+![](https://drive.google.com/file/d/1M3PHj-pSTCrO5bdV1frsgq1vBfFKviMa/view?usp=drive_link)![](https://drive.google.com/file/d/1M3PHj-pSTCrO5bdV1frsgq1vBfFKviMa/view?usp=drive_link)
